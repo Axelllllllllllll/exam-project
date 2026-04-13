@@ -1,0 +1,35 @@
+:root { --bg: #f4f7f6; --card: #fff; --primary: #007bff; --text: #333; --radius: 8px; }
+body { font-family: 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 20px; }
+.container { max-width: 800px; margin: 0 auto; background: var(--card); padding: 25px; border-radius: var(--radius); box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+h1, h2 { text-align: center; margin-bottom: 20px; }
+.form-group { margin-bottom: 15px; }
+label { display: block; margin-bottom: 5px; font-weight: 500; }
+input, select, textarea { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; }
+button { width: 100%; padding: 12px; background: var(--primary); color: #fff; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; }
+button:hover { opacity: 0.9; }
+.nav { display: flex; justify-content: space-between; margin-bottom: 20px; background: #e9ecef; padding: 10px 15px; border-radius: 4px; }
+.nav a { text-decoration: none; color: #333; font-weight: 500; }
+.alert { padding: 10px; margin-bottom: 15px; border-radius: 4px; display: none; }
+.alert.show { display: block; }
+.alert.error { background: #f8d7da; color: #721c24; }
+.alert.success { background: #d4edda; color: #155724; }
+
+/* Таблица и карточки */
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { padding: 10px; border-bottom: 1px solid #eee; text-align: left; }
+.status-Новая { color: #007bff; }
+.status-Идет\ обучение { color: #ffc107; }
+.status-Обучение\ завершено { color: #28a745; }
+
+/* Слайдер */
+.slider { position: relative; height: 200px; overflow: hidden; border-radius: var(--radius); margin-bottom: 20px; background: #000; }
+.slide { position: absolute; width: 100%; height: 100%; opacity: 0; transition: opacity 0.5s; object-fit: cover; }
+.slide.active { opacity: 1; }
+.slider-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.7); border: none; padding: 10px; cursor: pointer; width: auto; font-size: 18px; }
+.slider-btn.prev { left: 10px; }
+.slider-btn.next { right: 10px; }
+
+/* Отзыв */
+.review-box { margin-top: 10px; padding: 10px; background: #f8f9fa; border-radius: 4px; }
+.review-box textarea { margin-bottom: 5px; }
+.hidden { display: none; }

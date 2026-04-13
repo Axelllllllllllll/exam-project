@@ -1,0 +1,23 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Мои заявки</title><link rel="stylesheet" href="style.css"></head>
+<body data-page="dashboard">
+<div class="container">
+    <div class="nav">
+        <span>Пользователь: <b id="userName"></b></span>
+        <div><a href="create.html">Новая заявка</a> | <a href="#" onclick="logout()">Выйти</a></div>
+    </div>
+
+    <!-- Слайдер (4 изображения, авто 3сек, кнопки) -->
+    <div class="slider">
+        <img src="https://picsum.photos/800/200?random=1" class="slide active">
+        <img src="https://picsum.photos/800/200?random=2" class="slide">
+        <img src="https://picsum.photos/800/200?random=3" class="slide">
+        <img src="https://picsum.photos/800/200?random=4" class="slide">
+        <button class="slider-btn prev">❮</button>
+        <button class="slider-btn next">❯</button>
+    </div>
+
+    <h2>Мои заявки на обучение</h2>
+    <table><thead><tr><th>#</th><th>Курс</th><th>Дата</th><th>Статус</th><th>Отзыв</th></tr></thead>
+    <tbody id="reqList"></tbody></table>
+</div>
+<script src="script.js"></script></body></html>
